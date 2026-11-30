@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.146",
-  "updated_at": "2026-11-30T23:41:18Z",
+  "config_version": "1.147",
+  "updated_at": "2026-11-30T23:42:29Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -47,5 +47,15 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1796082149769",
+      "name": "رفع راوتر وي 10 جيجا",
+      "protocol": "ssh",
+      "link": "ssh:\/\/u3601_b9a9:p622437@179.67.200.45:443#Server+VIP",
+      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
+      "enabled": true,
+      "subtitle": "تأكد ان متبقي ايام في الباقة"
+    }
+  ]
 }
