@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.145",
-  "updated_at": "2026-11-30T23:39:25Z",
+  "config_version": "1.146",
+  "updated_at": "2026-11-30T23:41:18Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -28,6 +28,24 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [],
+  "servers": [
+    {
+      "id": "srv-1796082078903",
+      "name": "Server VIP",
+      "protocol": "ssh",
+      "link": "ssh:\/\/u3601_b9a9:p622437@179.67.200.45:443#Server+VIP",
+      "icon_url": "https:\/\/flagcdn.com\/w160\/de.png",
+      "enabled": true,
+      "country": "DE",
+      "tag": "",
+      "use": [],
+      "host": "179.67.200.45",
+      "port": 443,
+      "transport": "tcp",
+      "security": "none",
+      "note": "",
+      "order": 1
+    }
+  ],
   "configs": []
 }
