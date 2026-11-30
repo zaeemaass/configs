@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.22",
-  "updated_at": "2026-11-30T23:34:07Z",
+  "config_version": "1.23",
+  "updated_at": "2026-11-30T23:38:46Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -28,28 +28,7 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1796076353979",
-      "name": "Server VIP",
-      "protocol": "ssh",
-      "link": "ssh:\/\/Abdullah:Abdullah@2.24.148.98:443#Server+VIP",
-      "icon_url": "https:\/\/flagcdn.com\/w160\/gb.png",
-      "enabled": true,
-      "country": "GB",
-      "tag": "",
-      "use": [
-        "browsing",
-        "gaming"
-      ],
-      "host": "2.24.148.98",
-      "port": 443,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 1
-    }
-  ],
+  "servers": [],
   "configs": [
     {
       "id": "cfg-1796081546959",
