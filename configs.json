@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "config_version": "1.001",
+  "updated_at": "2026-11-30T18:38:33Z",
+  "admob": {
+    "enabled": false,
+    "interstitial_unit": "",
+    "app_id": ""
+  },
+  "announcement": {
+    "title": "",
+    "text": "",
+    "image_url": "",
+    "url": "",
+    "button": "",
+    "enabled": false
+  },
+  "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
+  "app": {
+    "latest_version": "",
+    "version_code": 0,
+    "min_version": "",
+    "update_url": "",
+    "changelog": ""
+  },
+  "servers": [],
+  "configs": []
+}
