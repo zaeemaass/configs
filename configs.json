@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.046",
-  "updated_at": "2026-12-01T23:17:37Z",
+  "config_version": "1.047",
+  "updated_at": "2026-12-01T23:34:41Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -16,9 +16,9 @@
     "enabled": false
   },
   "notice": {
-    "id": "1796167043229",
+    "id": "1796168081658",
     "title": "",
-    "text": "تم تحديث جميع السيرفرات"
+    "text": "تم تحديث جميع السيرفرات بنجاح"
   },
   "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
