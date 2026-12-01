@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.047",
-  "updated_at": "2026-12-01T23:34:41Z",
+  "config_version": "1.048",
+  "updated_at": "2026-12-01T23:35:15Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -16,7 +16,7 @@
     "enabled": false
   },
   "notice": {
-    "id": "1796168081658",
+    "id": "1796168115280",
     "title": "",
     "text": "تم تحديث جميع السيرفرات بنجاح"
   },
