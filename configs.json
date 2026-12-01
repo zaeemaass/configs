@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.004",
-  "updated_at": "2026-12-01T09:17:42Z",
+  "config_version": "1.001",
+  "updated_at": "2026-12-01T23:17:23Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -16,9 +16,9 @@
     "enabled": false
   },
   "notice": {
-    "id": "1796116662511",
-    "title": "Abdullah Tunnel VPN",
-    "text": "تم تحديث جميع السيرفرات بنجاح ✅"
+    "id": "1796167043229",
+    "title": "",
+    "text": "تم تحديث جميع السيرفرات"
   },
   "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
