@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.155",
-  "updated_at": "2026-12-01T01:01:47Z",
+  "config_version": "1.156",
+  "updated_at": "2026-12-01T01:02:06Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -52,7 +52,7 @@
       "id": "cfg-1796082149769",
       "name": "رفع راوتر وي 10 جيجا",
       "protocol": "ssh",
-      "link": "ssh:\/\/u3601_b9a9:p622437@179.67.200.45:443#Server+VIP",
+      "link": "ssh:\/\/u3601_b9a9:p622437@179.67.200.45:443?sni=http%3A%2F%2Ftansik.digital.gov.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+10+%D8%AC%D9%8A%D8%AC%D8%A7",
       "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
       "enabled": true,
       "subtitle": "تأكد ان متبقي ايام في الباقة"
