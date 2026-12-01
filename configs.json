@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.157",
-  "updated_at": "2026-12-01T02:23:59Z",
+  "config_version": "1.158",
+  "updated_at": "2026-12-01T02:24:35Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -16,7 +16,7 @@
     "enabled": false
   },
   "notice": {
-    "id": "1796091839622",
+    "id": "1796091875788",
     "title": "تجربة",
     "text": "تجربة"
   },
