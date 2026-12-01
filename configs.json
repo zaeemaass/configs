@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.158",
-  "updated_at": "2026-12-01T02:24:35Z",
+  "config_version": "1.001",
+  "updated_at": "2026-12-01T06:11:50Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -16,7 +16,7 @@
     "enabled": false
   },
   "notice": {
-    "id": "1796091875788",
+    "id": "1796105447331",
     "title": "تجربة",
     "text": "تجربة"
   },
@@ -28,34 +28,6 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1796082078903",
-      "name": "Server VIP",
-      "protocol": "ssh",
-      "link": "ssh:\/\/u3601_b9a9:p622437@179.67.200.45:443#Server+VIP",
-      "icon_url": "https:\/\/flagcdn.com\/w160\/de.png",
-      "enabled": true,
-      "country": "DE",
-      "tag": "",
-      "use": [],
-      "host": "179.67.200.45",
-      "port": 443,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 1
-    }
-  ],
-  "configs": [
-    {
-      "id": "cfg-1796082149769",
-      "name": "رفع راوتر وي 10 جيجا",
-      "protocol": "ssh",
-      "link": "ssh:\/\/u3601_b9a9:p622437@179.67.200.45:443?sni=http%3A%2F%2Ftansik.digital.gov.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+10+%D8%AC%D9%8A%D8%AC%D8%A7",
-      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
-      "enabled": true,
-      "subtitle": "تأكد ان متبقي ايام في الباقة"
-    }
-  ]
+  "servers": [],
+  "configs": []
 }
