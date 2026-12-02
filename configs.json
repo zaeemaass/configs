@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.054",
-  "updated_at": "2026-12-02T02:50:47Z",
+  "config_version": "1.055",
+  "updated_at": "2026-12-02T02:50:51Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -29,16 +29,5 @@
     "changelog": ""
   },
   "servers": [],
-  "configs": [
-    {
-      "id": "cfg-1796173423650",
-      "name": "رفع راوتر وي الخلصان",
-      "protocol": "ssh",
-      "link": "ssh:\/\/:@:443?sni=tansik.digital.gov.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+%D8%A7%D9%84%D8%AE%D9%84%D8%B5%D8%A7%D9%86",
-      "port": 443,
-      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
-      "enabled": true,
-      "subtitle": "استهلاك لحد 10 جيجا كل شهر"
-    }
-  ]
+  "configs": []
 }
