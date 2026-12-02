@@ -1,1 +1,2 @@
 ssh://u3601_a273:p97ea8f@2.25.23.192:443#Server+VIP
+ssh://:@:443?sni=ekb.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+%D8%A7%D9%84%D8%AE%D9%84%D8%B5%D8%A7%D9%86
