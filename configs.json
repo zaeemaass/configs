@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.059",
-  "updated_at": "2026-12-02T03:46:56Z",
+  "config_version": "1.060",
+  "updated_at": "2026-12-02T03:48:14Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -32,8 +32,8 @@
     {
       "id": "srv-1796180473153",
       "name": "Server VIP",
-      "protocol": "vless",
-      "link": "vless:\/\/p97ea8f@2.25.23.192:443?type=tcp&security=none&encryption=none#Server+VIP",
+      "protocol": "ssh",
+      "link": "ssh:\/\/u3601_a273:p97ea8f@2.25.23.192:443#Server+VIP",
       "icon_url": "https:\/\/flagcdn.com\/w160\/fr.png",
       "enabled": true,
       "country": "FR",
