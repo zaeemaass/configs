@@ -1,2 +1,0 @@
-ssh://u3601_cf5d:p142c12@2.25.23.192:443#Server+VIP
-ssh://u3601_cf5d:p142c12@2.25.23.192:443#Server+VIP
