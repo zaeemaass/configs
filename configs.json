@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.001",
-  "updated_at": "2026-12-02T13:52:56Z",
+  "config_version": "1.002",
+  "updated_at": "2026-12-02T14:50:10Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -17,12 +17,17 @@
   },
   "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
-    "latest_version": "",
+    "latest_version": "55555",
     "version_code": 0,
     "min_version": "",
     "update_url": "",
     "changelog": ""
   },
   "servers": [],
-  "configs": []
+  "configs": [],
+  "notice": {
+    "id": "",
+    "title": "",
+    "text": ""
+  }
 }
