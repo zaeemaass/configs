@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.002",
-  "updated_at": "2026-12-02T15:37:02Z",
+  "config_version": "1.003",
+  "updated_at": "2026-12-02T15:38:18Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -42,5 +42,16 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1796225898790",
+      "name": "رفع راوتر وي الخلصان",
+      "protocol": "random:ssh",
+      "link": "ssh:\/\/u3601_cf5d:p142c12@2.25.23.192:443?sni=mcit.gov.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+%D8%A7%D9%84%D8%AE%D9%84%D8%B5%D8%A7%D9%86",
+      "port": 443,
+      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
+      "enabled": true,
+      "subtitle": "استهلاك لحد 10 جيجا كل شهر"
+    }
+  ]
 }
