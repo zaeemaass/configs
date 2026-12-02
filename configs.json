@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.061",
-  "updated_at": "2026-12-02T03:48:30Z",
+  "config_version": "1.001",
+  "updated_at": "2026-12-02T13:29:43Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -15,11 +15,6 @@
     "button": "",
     "enabled": false
   },
-  "notice": {
-    "id": "1796168115280",
-    "title": "",
-    "text": "تم تحديث جميع السيرفرات بنجاح"
-  },
   "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
     "latest_version": "",
@@ -28,35 +23,6 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1796180473153",
-      "name": "Server VIP",
-      "protocol": "ssh",
-      "link": "ssh:\/\/u3601_a273:p97ea8f@2.25.23.192:443#Server+VIP",
-      "icon_url": "https:\/\/flagcdn.com\/w160\/fr.png",
-      "enabled": true,
-      "country": "FR",
-      "tag": "Super fast 🚀",
-      "use": [],
-      "host": "2.25.23.192",
-      "port": 443,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 1
-    }
-  ],
-  "configs": [
-    {
-      "id": "cfg-1796183204046",
-      "name": "رفع راوتر وي الخلصان",
-      "protocol": "random:ssh",
-      "link": "ssh:\/\/:@:443?sni=ekb.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+%D8%A7%D9%84%D8%AE%D9%84%D8%B5%D8%A7%D9%86",
-      "port": 443,
-      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
-      "enabled": true,
-      "subtitle": "استهلاك لحد 10 جيجا شهريا"
-    }
-  ]
+  "servers": [],
+  "configs": []
 }
