@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.003",
-  "updated_at": "2026-12-03T04:37:31Z",
+  "config_version": "1.004",
+  "updated_at": "2026-12-03T04:37:39Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -14,6 +14,11 @@
     "url": "",
     "button": "",
     "enabled": false
+  },
+  "notice": {
+    "id": "1796272659682",
+    "title": "",
+    "text": "تجرلة"
   },
   "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
