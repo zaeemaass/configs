@@ -1,2 +1,0 @@
-ssh://Abdullah:Abdullah@2.24.148.98:443#Server+VIP
-ssh://Abdullah:Abdullah@2.24.148.98:443?sni=digital.gov.eg#%D8%B1%D9%84%D8%B9+%D9%88%D9%8A
