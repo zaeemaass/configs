@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.002",
-  "updated_at": "2026-12-03T05:24:56Z",
+  "config_version": "1.003",
+  "updated_at": "2026-12-03T05:26:54Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -42,5 +42,16 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1796275614023",
+      "name": "رلع وي",
+      "protocol": "random:ssh",
+      "link": "ssh:\/\/Abdullah:Abdullah@2.24.148.98:443#Server+VIP",
+      "port": 443,
+      "icon_url": "",
+      "enabled": true,
+      "subtitle": ""
+    }
+  ]
 }
