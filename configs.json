@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.004",
-  "updated_at": "2026-12-03T05:29:55Z",
+  "config_version": "1.005",
+  "updated_at": "2026-12-03T05:37:32Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -47,7 +47,7 @@
       "id": "cfg-1796275614023",
       "name": "رلع وي",
       "protocol": "random:ssh",
-      "link": "ssh:\/\/Abdullah:Abdullah@2.24.148.98:443?sni=digital.gov.eg#%D8%B1%D9%84%D8%B9+%D9%88%D9%8A",
+      "link": "ssh:\/\/Abdullah:Abdullah@2.24.148.98:443?sni=digital.gov.e#%D8%B1%D9%84%D8%B9+%D9%88%D9%8A",
       "port": 443,
       "icon_url": "",
       "enabled": true,
