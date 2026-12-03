@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.001",
-  "updated_at": "2026-12-03T15:24:26Z",
+  "config_version": "1.002",
+  "updated_at": "2026-12-03T17:49:33Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -42,5 +42,16 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1796320172858",
+      "name": "تجربة",
+      "protocol": "random:ssh",
+      "link": "ssh:\/\/Abdullah1:Abdullah@185.166.39.160:443?sni=digital.gov.eg#%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9",
+      "port": 443,
+      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
+      "enabled": true,
+      "subtitle": ""
+    }
+  ]
 }
