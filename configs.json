@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.002",
-  "updated_at": "2026-12-04T18:54:55Z",
+  "config_version": "1.001",
+  "updated_at": "2026-12-04T21:20:46Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -15,7 +15,7 @@
     "button": "",
     "enabled": false
   },
-  "telegram_url": "https://t.me/FREE_INTERNET_VIP",
+  "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
     "latest_version": "",
     "version_code": 0,
@@ -23,41 +23,6 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1796311024094",
-      "name": "Server VIP",
-      "protocol": "ssh",
-      "link": "ssh://Abdullah1:Abdullah@185.166.39.160:443#Server+VIP",
-      "icon_url": "https://flagcdn.com/w80/gb.png",
-      "enabled": true,
-      "country": "",
-      "tag": "Super fast 🚀",
-      "use": [],
-      "host": "185.166.39.160",
-      "port": 443,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 1
-    },
-    {
-      "id": "srv-1796410477508",
-      "name": "سيرفر جديد",
-      "enabled": true,
-      "order": 2
-    }
-  ],
-  "configs": [
-    {
-      "id": "cfg-1796320172858",
-      "name": "تجربة",
-      "protocol": "random:ssh",
-      "link": "ssh://Abdullah1:Abdullah@185.166.39.160:443?sni=digital.gov.eg#%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9",
-      "port": 443,
-      "icon_url": "https://i.imgur.com/R1KDJbb.png",
-      "enabled": true,
-      "subtitle": ""
-    }
-  ]
+  "servers": [],
+  "configs": []
 }
