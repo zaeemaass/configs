@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.002",
-  "updated_at": "2026-12-10T21:37:06Z",
+  "config_version": "1.003",
+  "updated_at": "2026-12-10T21:45:03Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -47,5 +47,16 @@
       "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1796939103501",
+      "name": "رفع راوتر وي الخلصان",
+      "protocol": "random:ssh",
+      "link": "ssh:\/\/:@:443?sni=moa.gov.eg#%D8%B1%D9%81%D8%B9+%D8%B1%D8%A7%D9%88%D8%AA%D8%B1+%D9%88%D9%8A+%D8%A7%D9%84%D8%AE%D9%84%D8%B5%D8%A7%D9%86",
+      "port": 443,
+      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
+      "enabled": true,
+      "subtitle": "تأكد ان باقي ايام في الباقه"
+    }
+  ]
 }
