@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.006",
-  "updated_at": "2026-12-11T00:14:02Z",
+  "config_version": "1.007",
+  "updated_at": "2026-12-11T00:15:14Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -59,7 +59,7 @@
       "subtitle": "تأكد ان باقي ايام في الباقه",
       "servers": [
         {
-          "id": "srv-1796948042613-1",
+          "id": "srv-1796948114183-1",
           "name": "Server+VIP",
           "protocol": "ssh",
           "link": "ssh:\/\/Abdullah:Abdullah22@2.25.23.192:443#Server+VIP",
