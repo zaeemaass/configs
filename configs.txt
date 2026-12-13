@@ -1,2 +1,0 @@
-ssh://Abdullah:Abdullah22@2.25.23.192:443#Server+VIP
-ssh://Abdullah:Abdullah22@2.25.23.192:443#Server+VIP
