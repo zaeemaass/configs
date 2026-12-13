@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.012",
-  "updated_at": "2026-12-11T00:53:34Z",
+  "config_version": "1.001",
+  "updated_at": "2026-12-13T08:30:21Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -15,11 +15,6 @@
     "button": "",
     "enabled": false
   },
-  "notice": {
-    "id": "1796922831876",
-    "title": "تجريبي",
-    "text": "تجريبي"
-  },
   "telegram_url": "https:\/\/t.me\/FREE_INTERNET_VIP",
   "app": {
     "latest_version": "",
@@ -28,49 +23,6 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1796938626539",
-      "name": "Server VIP",
-      "protocol": "ssh",
-      "link": "ssh:\/\/Abdullah:Abdullah22@2.25.23.192:443#Server+VIP",
-      "icon_url": "https:\/\/flagcdn.com\/w160\/fr.png",
-      "enabled": true,
-      "country": "",
-      "tag": "Super | fast 🚀",
-      "use": [],
-      "host": "2.25.23.192",
-      "port": 443,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 1
-    }
-  ],
-  "configs": [
-    {
-      "id": "cfg-1796939103501",
-      "name": "رفع راوتر وي الخلصان",
-      "protocol": "ssh",
-      "link": "ssh:\/\/Abdullah:Abdullah22@2.25.23.192:443#Server+VIP",
-      "port": 443,
-      "icon_url": "https:\/\/i.imgur.com\/R1KDJbb.png",
-      "enabled": true,
-      "subtitle": "تأكد ان باقي ايام في الباقه",
-      "servers": [
-        {
-          "id": "srv-1796950414293-1",
-          "name": "Server+VIP",
-          "protocol": "ssh",
-          "link": "ssh:\/\/Abdullah:Abdullah22@2.25.23.192:443#Server+VIP",
-          "host": "2.25.23.192",
-          "port": 443,
-          "transport": "tcp",
-          "security": "none",
-          "order": 1,
-          "enabled": true
-        }
-      ]
-    }
-  ]
+  "servers": [],
+  "configs": []
 }
