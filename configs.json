@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.004",
-  "updated_at": "2026-12-14T03:39:14Z",
+  "config_version": "1.005",
+  "updated_at": "2026-12-14T03:46:01Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -28,7 +28,7 @@
       "id": "srv-1797219044553",
       "name": "Server",
       "protocol": "ssh",
-      "link": "ssh:\/\/sshmax-abdullahggg:abdullahghhh@fr2.comnpmjs.com:80#",
+      "link": "ssh:\/\/sshmax-abdullahggg:abdullahghhh@fr2.comnpmjs.com:80#Server",
       "icon_url": "https:\/\/flagcdn.com\/w160\/fr.png",
       "enabled": true,
       "country": "FR",
