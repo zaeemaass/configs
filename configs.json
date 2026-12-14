@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.008",
-  "updated_at": "2026-12-14T03:53:49Z",
+  "config_version": "1.009",
+  "updated_at": "2026-12-14T03:59:40Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -23,35 +23,6 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [
-    {
-      "id": "srv-1797219044553",
-      "name": "Server",
-      "protocol": "ssh",
-      "link": "ssh:\/\/sshmax-abdullahggg:abdullahghhh@fr2.comnpmjs.com:80#Server",
-      "icon_url": "https:\/\/flagcdn.com\/w160\/fr.png",
-      "enabled": true,
-      "country": "FR",
-      "tag": "",
-      "use": [],
-      "host": "fr2.comnpmjs.com",
-      "port": 80,
-      "transport": "tcp",
-      "security": "none",
-      "note": "",
-      "order": 1
-    }
-  ],
-  "configs": [
-    {
-      "id": "cfg-1797219554273",
-      "name": "100 ميجا فودافون",
-      "protocol": "ssh",
-      "link": "ssh:\/\/:@:443?sni=moss.gov.eg%3A80&payload=GET+wss%3A%2F%2Ffr2.comnpmjs.com%2F+HTTP%2F1.1%5Bcrlf%5DHost%3A+moss.gov.eg%5Bcrlf%5DUpgrade%3A+Websocket%5Bcrlf%5DConnection%3A+Keep-Alive%5Bcrlf%5D%5Bcrlf%5D#100+%D9%85%D9%8A%D8%AC%D8%A7+%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86",
-      "port": 443,
-      "icon_url": "https:\/\/i.imgur.com\/Yi8gfVA.png",
-      "enabled": true,
-      "subtitle": "تجربه بأذن الله ناجحه"
-    }
-  ]
+  "servers": [],
+  "configs": []
 }
