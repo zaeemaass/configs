@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.010",
-  "updated_at": "2026-12-14T04:00:22Z",
+  "config_version": "1.011",
+  "updated_at": "2026-12-14T04:03:31Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -39,7 +39,11 @@
       "transport": "",
       "security": "",
       "note": "",
-      "order": 1
+      "order": 1,
+      "user": "sshmax-abdullahggg",
+      "pass": "abdullahghhh",
+      "net": "tcp",
+      "sec": "none"
     }
   ],
   "configs": []
