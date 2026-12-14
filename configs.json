@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.009",
-  "updated_at": "2026-12-14T03:59:40Z",
+  "config_version": "1.010",
+  "updated_at": "2026-12-14T04:00:22Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -23,6 +23,24 @@
     "update_url": "",
     "changelog": ""
   },
-  "servers": [],
+  "servers": [
+    {
+      "id": "srv-1797220822332",
+      "name": "",
+      "protocol": "ssh",
+      "link": "",
+      "icon_url": "",
+      "enabled": true,
+      "country": "",
+      "tag": "",
+      "use": [],
+      "host": "",
+      "port": 80,
+      "transport": "",
+      "security": "",
+      "note": "",
+      "order": 1
+    }
+  ],
   "configs": []
 }
