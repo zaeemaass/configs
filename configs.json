@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "config_version": "1.011",
-  "updated_at": "2026-12-14T04:03:31Z",
+  "config_version": "1.001",
+  "updated_at": "2026-12-14T04:10:43Z",
   "admob": {
     "enabled": false,
     "interstitial_unit": "",
@@ -25,26 +25,33 @@
   },
   "servers": [
     {
-      "id": "srv-1797220822332",
-      "name": "",
+      "id": "srv-1797221356908",
+      "name": "تجربة",
       "protocol": "ssh",
-      "link": "",
+      "link": "ssh:\/\/sshmax-abdullahggg:abdullahghhh@fr2.comnpmjs.com:80#",
       "icon_url": "",
       "enabled": true,
       "country": "",
       "tag": "",
       "use": [],
-      "host": "",
+      "host": "fr2.comnpmjs.com",
       "port": 80,
-      "transport": "",
-      "security": "",
+      "transport": "tcp",
+      "security": "none",
       "note": "",
-      "order": 1,
-      "user": "sshmax-abdullahggg",
-      "pass": "abdullahghhh",
-      "net": "tcp",
-      "sec": "none"
+      "order": 1
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "id": "cfg-1797221422135",
+      "name": "100 ميجا فودافون",
+      "protocol": "ssh",
+      "link": "ssh:\/\/sshmax-abdullahggg:abdullahghhh@fr2.comnpmjs.com:80#",
+      "port": 80,
+      "icon_url": "https:\/\/i.imgur.com\/Yi8gfVA.png",
+      "enabled": true,
+      "subtitle": ""
+    }
+  ]
 }
