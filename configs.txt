@@ -1,0 +1,1 @@
+ssh://sshmax-abdullahggg:abdullahghhh@fr2.comnpmjs.com:80#
